@@ -33,5 +33,6 @@ data/__MACOSX/
 !data/.gitkeep
 !models/.gitkeep
 *.zip
+*.pdf
 
 *.log
